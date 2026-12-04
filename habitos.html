@@ -1543,9 +1543,9 @@ function delDailyGoal(id){
   save();renderDailyGoals();
 }
 function renderDailyGoals(){
-  // Llenar selector de área
+  // Llenar selector de área (siempre, por si AREAS ya está definida)
   var sel=document.getElementById('home-goal-area');
-  if(sel&&sel.options.length<=1){
+  if(sel&&typeof AREAS!=='undefined'&&AREAS.length){
     sel.innerHTML='<option value="">— Área —</option>'+AREAS.map(function(a){return'<option value="'+a.id+'">'+a.icon+' '+a.name+'</option>'}).join('');
   }
   var el=document.getElementById('home-daily-goals-list');if(!el)return;

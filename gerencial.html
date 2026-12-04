@@ -403,19 +403,38 @@ const KEY = "gerencial_v1";
 const SEED = {
   meta: { createdAt: new Date().toISOString(), version: 1 },
   projects: [
-    { id:"p_colf",  name:"Colfarming",         cat:"Bufalera",     status:"green", risk:"medio", critical:true,  lastUpdate:null, nextStep:"", notes:"" },
-    { id:"p_buff",  name:"Bufalera",           cat:"Bufalera",     status:"amber", risk:"alto",  critical:true,  lastUpdate:null, nextStep:"", notes:"" },
-    { id:"p_ques",  name:"Quesera",            cat:"Lácteos",      status:"green", risk:"medio", critical:true,  lastUpdate:null, nextStep:"", notes:"" },
-    { id:"p_lazo",  name:"Lazo Millonario",    cat:"Lácteos",      status:"amber", risk:"medio", critical:false, lastUpdate:null, nextStep:"", notes:"" },
-    { id:"p_111",   name:"Admin 111",          cat:"Admin",        status:"green", risk:"bajo",  critical:false, lastUpdate:null, nextStep:"", notes:"" },
-    { id:"p_inmo",  name:"Inmoglobal",         cat:"Inmobiliario", status:"green", risk:"medio", critical:true,  lastUpdate:null, nextStep:"", notes:"" },
-    { id:"p_caba",  name:"Cabalgatas",         cat:"Turismo",      status:"amber", risk:"alto",  critical:false, lastUpdate:null, nextStep:"", notes:"" }
+    { id:"p_zamb",  name:"Zambalu",                 cat:"Inversión",     status:"red",   risk:"alto",  critical:true,  lastUpdate:null, nextStep:"Presentar informe de seguimiento", notes:"Pendiente informe de seguimiento — entregar YA." },
+    { id:"p_camp",  name:"Campo Alegre",            cat:"Inversión",     status:"red",   risk:"alto",  critical:true,  lastUpdate:null, nextStep:"Informe seguimiento + Documento Gustavo + Prefactibilidad", notes:"3 entregables encadenados: informe, documento Gustavo, prefactibilidad." },
+    { id:"p_proc",  name:"Procesos del Sistema",    cat:"Dirección",     status:"amber", risk:"alto",  critical:true,  lastUpdate:null, nextStep:"Montar: comités comerciales semanales + seguimiento caja semanal por proyecto + plan de trabajo por proyecto", notes:"Mi rol: estructurar, guiar, consolidar información y producir informes evaluables por proyecto." },
+    { id:"p_buff",  name:"Bufalera",                cat:"Bufalera",      status:"amber", risk:"alto",  critical:true,  lastUpdate:null, nextStep:"Aclarar flujos necesarios + montar flujo de caja", notes:"" },
+    { id:"p_ques",  name:"Quesera",                 cat:"Lácteos",       status:"amber", risk:"alto",  critical:true,  lastUpdate:null, nextStep:"Aclarar flujos necesarios + plan de inversión y de trabajo", notes:"" },
+    { id:"p_colf",  name:"Colfarming",              cat:"Bufalera",      status:"green", risk:"medio", critical:true,  lastUpdate:null, nextStep:"", notes:"" },
+    { id:"p_lazo",  name:"Lazo Millonario",         cat:"Lácteos",       status:"amber", risk:"medio", critical:false, lastUpdate:null, nextStep:"", notes:"" },
+    { id:"p_111",   name:"Admin 111",               cat:"Admin",         status:"green", risk:"bajo",  critical:false, lastUpdate:null, nextStep:"", notes:"" },
+    { id:"p_inmo",  name:"Inmoglobal",              cat:"Inmobiliario",  status:"green", risk:"medio", critical:true,  lastUpdate:null, nextStep:"", notes:"" },
+    { id:"p_caba",  name:"Cabalgatas",              cat:"Turismo",       status:"amber", risk:"alto",  critical:false, lastUpdate:null, nextStep:"", notes:"" },
+    { id:"p_vent",  name:"Ventas (STANDBY)",        cat:"Comercial",     status:"amber", risk:"medio", critical:false, lastUpdate:null, nextStep:"PAUSADO hasta cerrar urgencias Zambalu, Campo Alegre y flujos Bufalera/Quesera", notes:"Standby decidido el 2026-12-03: hay urgencias de dirección y seguimiento más críticas." }
   ],
-  priorities: {},
+  priorities: (function(){
+    var t = new Date().toISOString().slice(0,10);
+    return { [t]: [
+      { id:"seed1", text:"Informe seguimiento Zambalu",              projectId:"p_zamb", minutes:60, status:"todo" },
+      { id:"seed2", text:"Informe seguimiento Campo Alegre",         projectId:"p_camp", minutes:60, status:"todo" },
+      { id:"seed3", text:"Aclarar flujos Bufalera y Quesera",        projectId:"p_buff", minutes:45, status:"todo" }
+    ]};
+  })(),
   habits:     {},
-  goals:      {},
+  goals:      {
+    week: [
+      { id:"g1", text:"Entregar informes Zambalu + Campo Alegre",    projectId:"p_camp", status:"todo" },
+      { id:"g2", text:"Documento Gustavo (Campo Alegre)",            projectId:"p_camp", status:"todo" },
+      { id:"g3", text:"Montar módulo: comités comerciales + caja semanal por proyecto", projectId:"p_proc", status:"todo" }
+    ]
+  },
   finance:    {},
-  notes:      {}
+  notes:      {
+    global: "VENTAS EN STANDBY. Prioridades esta semana: Zambalu, Campo Alegre, aclarar flujos Bufalera/Quesera, montar procesos (comités + caja semanal por proyecto). Rol de dirección: estructurar, consolidar, producir informes por proyecto."
+  }
 };
 
 let db = load();
