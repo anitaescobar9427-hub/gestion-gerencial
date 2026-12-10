@@ -250,6 +250,53 @@ input,select,textarea{padding:9px 11px}
 .m3 button{font-size:11px;min-height:28px;padding:3px 8px}
 .chain{display:grid;grid-template-columns:repeat(14,1fr);gap:4px;margin-bottom:8px}.chain i{height:20px;border-radius:5px;background:#EDEFE9}.chain i.on{background:#38604B}.chain i.today{outline:2px solid #B7D94B}
 @media(max-width:760px){.eis-grid{grid-template-columns:1fr}.pom-time{font-size:52px}}
+
+/* V6 · Planificador del día */
+.pl-ritual{border-radius:18px;padding:22px 26px;margin:0 0 18px;display:flex;gap:20px;align-items:center;justify-content:space-between}
+.pl-ritual.morning{background:#202621;color:#F5F8F1}.pl-ritual.morning .eyebrow{color:#C4D0B9}
+.pl-ritual h2{font-size:24px;letter-spacing:-.8px;font-weight:650;margin:0 0 10px;line-height:1.2}.pl-ritual h2 span{color:var(--acid)}
+.pl-ritual ol{list-style:none;margin:0;padding:0;display:flex;gap:8px 20px;flex-wrap:wrap;font-size:12.5px}.pl-ritual li a{text-decoration:none;color:#C9D2C4}.pl-ritual li.ok a{color:var(--acid)}.pl-ritual li a:hover{text-decoration:underline}
+.pl-ritual-cta{display:flex;flex-direction:column;gap:6px;align-items:flex-end;flex-shrink:0}.pl-ritual button.light{color:#C9D2C4}
+.pl-ritual.on{background:var(--paper);border:1px solid var(--border);padding:16px 22px}.pl-ritual.on .eyebrow{margin-bottom:4px}.pl-prog{flex:1;min-width:0}.pl-prog p{margin:0;font-size:13px}.pl-prog .progress{margin:9px 0 0;max-width:520px}.pl-ritual.on button.light{color:var(--muted)}
+.pl-ritual.closed{background:#EAE6F7;color:#3D3359;padding:16px 22px}.pl-ritual.closed p{margin:0;font-size:13px}.pl-ritual.closed .eyebrow{color:#6E6290;margin-bottom:4px}
+.pl-week{background:var(--paper);border:1px solid var(--border);border-radius:var(--radius);padding:20px 23px;margin-bottom:18px}
+.pl-week-head{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;margin-bottom:12px}.pl-week-head h2{margin:0;font-size:17px;letter-spacing:-.4px}.pl-week-head p{margin:3px 0 0;color:var(--muted);font-size:12px}.pl-week-head .eyebrow{margin-bottom:4px}
+.pl-week-count{font-size:26px;font-weight:700;letter-spacing:-1px;color:#73824B}
+.pl-objs{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:10px}
+.pl-obj{display:flex;gap:10px;align-items:flex-start;background:#F7F8F3;border:1px solid var(--border);border-radius:12px;padding:11px 10px 11px 12px}.pl-obj.done{opacity:.6}.pl-obj.done b{text-decoration:line-through}
+.pl-obj-main{flex:1;min-width:0}.pl-obj-main b{display:block;font-size:13px;font-weight:600;line-height:1.3}.pl-obj-main small{display:block;font-size:10.5px;color:var(--muted);margin-top:3px}
+.pl-num{width:26px;height:26px;min-height:26px;padding:0;border-radius:50%;background:var(--acid);border:0;font-weight:700;font-size:12px;flex-shrink:0}.pl-num.done{background:#DDEEBD}
+.pl-x{min-height:24px;padding:0 6px;font-size:11px}
+.pl-obj-form{display:grid;grid-template-columns:1fr minmax(140px,220px) auto;gap:8px;margin-top:10px}.pl-obj-form input,.pl-obj-form select{padding:8px 10px}
+.pl-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:20px;align-items:start}
+.pl-cands{position:sticky;top:12px}.pl-tabs{margin:-6px 0 10px}.pl-help{margin:0 0 8px}
+.pl-cand-list{max-height:640px;overflow:auto;margin:0 -6px;padding:0 6px}
+.pl-cand{display:flex;gap:8px;align-items:flex-start;padding:9px 8px;border:1px solid var(--border);border-radius:10px;margin-bottom:7px;background:#fff;cursor:grab}
+.pl-cand:hover{border-color:#C9CFC3}.pl-cand.hot{border-left:3px solid #C2452F}.pl-cand.picked{outline:2px solid #7960C7;background:#F4F1FD}
+.pl-grip{color:#B3B9AE;font-size:11px;letter-spacing:-2px;padding-top:2px;user-select:none}
+.pl-cand-main{flex:1;min-width:0}.pl-cand-main b{display:block;font-size:12.5px;font-weight:550;line-height:1.3}.pl-cand-main small{display:flex;flex-wrap:wrap;gap:4px;margin-top:5px}
+.pl-cand-act{display:flex;flex-direction:column;align-items:flex-end}.pl-cand-act button{min-height:22px;padding:1px 6px;font-size:10.5px;white-space:nowrap}
+.pl-pickhint{background:#F4F1FD;border:1px solid #DAD3F7;border-radius:10px;padding:8px 10px;font-size:12px;margin-bottom:10px}
+.pl-more{width:100%;margin-top:4px}
+.pl-free{display:grid;grid-template-columns:1fr 84px 84px auto;gap:6px;margin-bottom:12px}.pl-free input,.pl-free select{padding:7px 9px;font-size:12px}.pl-free button{padding:6px 12px}
+.pl-scroll{max-height:620px;overflow:auto;border:1px solid var(--border);border-radius:12px;background:#FCFCFA}
+.pl-canvas{position:relative;margin-left:0}.pl-canvas.picking{cursor:copy}.pl-canvas.picking .pl-slot:hover{background:#F4F1FD}
+.pl-slot{position:absolute;left:0;right:0;border-top:1px solid #ECEEE8}.pl-slot.half{border-top:1px dashed #F1F2EE}.pl-slot span{position:absolute;left:8px;top:2px;font-size:10px;color:var(--muted);font-variant-numeric:tabular-nums}
+.pl-block,.pl-fixed{position:absolute;border-radius:8px;padding:3px 6px 3px 6px;display:flex;gap:7px;align-items:flex-start;overflow:hidden;font-size:12px;box-sizing:border-box}
+.pl-block{background:#EEF8C9;border:1px solid #CFE48A;cursor:grab;box-shadow:0 1px 2px #1d202014}.pl-block.pers{background:#EFEBFB;border-color:#D3CBF1}.pl-block.done{background:#F1F3EE;border-color:#E1E4DE}.pl-block.done b{text-decoration:line-through;color:var(--muted)}
+.pl-b-main>*,.pl-fixed>*{flex-shrink:0}.pl-fixed.short{flex-direction:row;align-items:center;gap:8px}.pl-fixed.short small{flex-shrink:0}
+.pl-block .check{height:20px;width:20px;min-height:20px;margin-top:1px;font-size:11px}
+.pl-b-main{flex:1;min-width:0}.pl-b-main b,.pl-fixed b{display:block;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.35}.pl-b-main small,.pl-fixed small{display:block;font-size:10px;color:var(--muted);white-space:nowrap}
+.pl-block.short{align-items:center}.pl-block.short .pl-b-main{display:flex;gap:8px;align-items:baseline}.pl-block.short .pl-b-main small{flex-shrink:0}
+.pl-b-act{display:flex;gap:2px;opacity:0;transition:opacity .15s}.pl-block:hover .pl-b-act,.pl-block:focus-within .pl-b-act{opacity:1}.pl-b-act button{min-height:20px;height:20px;padding:0 6px;font-size:11px;background:#ffffffcc;border-radius:6px}
+.pl-fixed{background:#F1F2EE;border:1px dashed #CDD2C8;color:#4B514D;cursor:pointer;flex-direction:column;gap:0;z-index:2}.pl-fixed.k-reunion{background:#EEF3F8;border-color:#C9D6E4}.pl-fixed.done{opacity:.55}
+.pl-now{position:absolute;left:52px;right:0;border-top:2px solid #C2452F;z-index:9;pointer-events:none}.pl-now span{position:absolute;left:-50px;top:-9px;background:#C2452F;color:#fff;font-size:9.5px;border-radius:5px;padding:1px 5px;font-variant-numeric:tabular-nums}
+.pl-ghost{display:none;position:absolute;left:62px;right:8px;height:28px;border:2px dashed #7960C7;border-radius:8px;background:#F4F1FDcc;font-size:10px;color:#5F517A;padding:5px 8px;pointer-events:none;z-index:20}
+.pl-legend{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin-top:10px;font-size:11px}.pl-legend .lg:before{content:'';display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:5px;vertical-align:-1px}.lg.task:before{background:#EEF8C9;border:1px solid #CFE48A}.lg.fixed:before{background:#F1F2EE;border:1px dashed #CDD2C8}
+.pl-bottom{margin-top:8px}
+.pl-close-list{border:1px solid var(--border);border-radius:10px;overflow:hidden}.pl-close-row{display:flex;gap:10px;align-items:center;justify-content:space-between;padding:8px 10px;border-bottom:1px solid var(--border)}.pl-close-row:last-child{border:0}.pl-close-row b{font-size:12.5px;font-weight:550}.pl-close-row select{width:auto;padding:6px 8px;font-size:12px}
+@media(max-width:1100px){.pl-grid{grid-template-columns:1fr}.pl-cands{position:static}.pl-cand-list{max-height:360px}}
+@media(max-width:760px){.pl-ritual{flex-direction:column;align-items:stretch;padding:18px}.pl-ritual h2{font-size:20px}.pl-ritual-cta{align-items:stretch}.pl-obj-form{grid-template-columns:1fr}.pl-free{grid-template-columns:1fr 70px 76px auto}.pl-b-act{opacity:1}}
 </style></head><body>
 <aside><a href="#hoy" class="brand" aria-label="Inicio"><b>1<span>%</span></b><div>a la vez<small>TU SEGUNDO CEREBRO</small></div></a><button class="capture" onclick="edit('note')">＋ Capturar <kbd>C</kbd></button><div class="navlabel">TU ESPACIO</div><nav id="nav"></nav><div class="navlabel area-label">VIDA & EMPRESAS</div><div id="area-nav"></div><div class="aside-end"><span class="dot"></span> <span id="save-state">Abriendo…</span><button class="navitem" onclick="go('ajustes')">⚙ Ajustes y respaldo</button><a href="Mi-segundo-cerebro-anterior.html">Ver herramienta anterior ↗</a><div class="avatar">A <span>Ana<small>Un poco mejor cada día.</small></span></div></div></aside>
 <div class="app"><header><div id="breadcrumb">Mi espacio / Hoy</div><button class="search-trigger" onclick="openSearch()">⌕ <span>Buscar en tu cerebro</span><kbd>/</kbd></button><button class="mini-capture" aria-label="Capturar" onclick="edit('note')">＋</button><span class="header-avatar">A</span></header><main id="view"></main><footer>1% A LA VEZ <span>Todo lo importante, en su lugar.</span><button id="sync-foot" onclick="go('ajustes')">Abriendo…</button></footer></div>
@@ -748,7 +795,7 @@ if(st.cur>=3)tips.push({p:3,i:'🔥',t:`Llevas ${st.cur} días seguidos cumplien
 if(!tips.length)tips.push({p:1,i:'✨',t:'Todo al día. Aprovecha para adelantar algo de tu meta más importante o regálate un rato para ti.'});
 return tips.sort((a,b)=>b.p-a.p).slice(0,4)}
 function greet(){const h=Math.floor(nowMin()/60);return h<12?'Buenos días':h<19?'Buenas tardes':'Buenas noches'}
-function todayView(){calCache=[];refreshExt(false);const t=E.today(),p=dayPlan(),tips=coachTips(p);
+function todayViewV5(){calCache=[];refreshExt(false);const t=E.today(),p=dayPlan(),tips=coachTips(p);
 const tasks=state.tasks.filter(active).filter(scoped).filter(x=>x.status!=='done'),focuses=tasks.filter(x=>x.focus),over=tasks.filter(x=>x.due&&x.due<t),todayR=dueRoutines(),done=todayR.filter(o=>o.done).length,meets=p.all.filter(x=>x.kind==='reunion'||x.kind==='evento').length;
 const upcoming=calItems(E.shift(t,1),E.shift(t,7)).slice(0,8);
 const pinned=state.notes.filter(active).filter(scoped).filter(n=>n.pinned),goals=state.goals.filter(active).filter(scoped);
@@ -763,6 +810,109 @@ const right=panel('Consejos para hoy',tips.map(x=>`<div class="tip"><span>${x.i}
  panel('Proyectos y metas',goals.length?goals.slice().sort(goalSort).slice(0,5).map(g=>{const h=goalHealth(g);return `<div class="goal-mini" onclick="go('metas')"><div class="gm-top"><b>${esc(g.title)}</b><span class="gc-health ${h.c}">${h.l}</span></div><div class="progress ${h.c}"><span style="width:${h.p.pct}%"></span></div><small>${h.p.pct}% · ${h.p.done}/${h.p.total} acciones${g.due?' · '+esc(dayLabel(g.due)):''}</small></div>`}).join(''):empty('Define tu próxima meta.','',btn('Crear meta',"edit('goal')")))+
  (pinned.length?panel('A la mano',pinned.slice(0,8).map(n=>`<div class="note-mini" onclick="edit('note','${n.id}',null,true)"><span>${esc(ae(n.area))}</span><b>${esc(n.title)}</b><small>${esc(n.area)}</small></div>`).join(''),btn('Memoria ↗',"go('memoria')",'ghost')):'');
 return heading('Tu día, <em>con intención.</em>','Lo que importa hoy para ti, tu familia, tus socios y tu cuerpo.',`${btn('＋ Evento',`editEvent(null,{date:'${t}'})`)}${btn('＋ Capturar',"edit('note')",'primary')}`)+scopes()+urgentHtml()+hero+stats+`<div class="dashboard-grid"><div>${left}</div><div>${right}</div></div>`}
+
+// ═══════════════════════════════════════════════
+// V6 · PLANIFICADOR DEL DÍA: OBJETIVOS DE LA SEMANA, BLOQUES Y RITUALES
+// ═══════════════════════════════════════════════
+const PL_START=6*60,PL_END=21*60,PL_SLOT=30,PL_PX=28;
+var plPick=null,plDrag=null,plFilter='sug',plScroll=null;
+function plRoot(){const s=state.settings;if(!s.planner||typeof s.planner!=='object')s.planner={};if(!s.planner.days||typeof s.planner.days!=='object')s.planner.days={};if(!s.planner.weeks||typeof s.planner.weeks!=='object')s.planner.weeks={};return s.planner}
+function plPeek(d){const p=state.settings&&state.settings.planner;return p&&p.days&&p.days[d]||null}
+function plDay(d=E.today()){const P=plRoot();if(!P.days[d])P.days[d]={blocks:[],started:false,closed:false,win:'',first:''};if(!Array.isArray(P.days[d].blocks))P.days[d].blocks=[];return P.days[d]}
+function plWeekPeek(ws=E.weekStart()){const p=state.settings&&state.settings.planner;return p&&p.weeks&&Array.isArray(p.weeks[ws])?p.weeks[ws]:[]}
+function plWeek(ws=E.weekStart()){const P=plRoot();if(!Array.isArray(P.weeks[ws]))P.weeks[ws]=[];return P.weeks[ws]}
+function plPrune(){const P=plRoot(),lim=E.shift(E.today(),-60);Object.keys(P.days).forEach(k=>{if(k<lim)delete P.days[k]});Object.keys(P.weeks).forEach(k=>{if(k<lim)delete P.weeks[k]})}
+function plSave(msg){plPrune();persist();draw();if(msg)toast(msg)}
+function plTask(b){return b.task?state.tasks.find(x=>x.id===b.task):null}
+function plBDone(b){const tk=plTask(b);return tk?tk.status==='done':!!b.done}
+function plHour(m){const h=Math.floor(m/60);return (h%12||12)+(h<12?' a. m.':' p. m.')}
+function plDurTxt(n){return n<60?n+' min':(n%60?(n/60).toFixed(1).replace('.',',')+' h':n/60+' h')}
+
+// ── Objetivos de la semana ──
+function plWeekHtml(){const ws=E.weekStart(),list=plWeekPeek(ws),done=list.filter(o=>o.done).length,prev=plWeekPeek(E.shift(ws,-7)).filter(o=>!o.done);
+const goals=state.goals.filter(active).slice().sort(goalSort);
+const row=(o,i)=>{const open=o.goal?state.tasks.filter(x=>x.goal===o.goal&&active(x)&&x.status!=='done').length:0;return `<div class="pl-obj ${o.done?'done':''}"><button class="pl-num ${o.done?'done':''}" onclick="plObjToggle('${o.id}')" aria-label="Marcar objetivo">${o.done?'✓':i+1}</button><div class="pl-obj-main"><b>${esc(o.text)}</b>${o.goal?`<small>◎ ${esc(titleFor(o.goal))}${open?` · ${open} ${open===1?'acción abierta':'acciones abiertas'}`:''}</small>`:''}</div><button class="ghost pl-x" onclick="plObjDel('${o.id}')" aria-label="Quitar objetivo">✕</button></div>`};
+const form=list.length<5?`<form class="pl-obj-form" onsubmit="event.preventDefault();plObjAdd(this)"><input name="t" maxlength="90" placeholder="${list.length?'Otro resultado para esta semana…':'Ej.: Entregar informe de seguimiento de Zambalu'}" aria-label="Nuevo objetivo de la semana"><select name="g" aria-label="Conectar con un proyecto"><option value="">Sin proyecto</option>${goals.map(g=>`<option value="${g.id}">${esc(g.title.slice(0,40))}</option>`).join('')}</select><button class="primary">Agregar</button></form>`:'';
+return `<section class="pl-week" id="pl-week"><div class="pl-week-head"><div><div class="eyebrow">SEMANA DEL ${esc(dayLabel(ws).toUpperCase())} AL ${esc(dayLabel(E.shift(ws,6)).toUpperCase())}</div><h2>Objetivos de la semana</h2><p>${list.length?'Cada día eliges bloques que mueven estos resultados.':'Elige de 3 a 5 resultados. Si los logras, la semana valió la pena.'}</p></div><span class="pl-week-count">${done}/${list.length||'—'}</span></div><div class="pl-objs">${list.map(row).join('')}</div>${form}${!list.length&&prev.length?`<button class="ghost" onclick="plObjCarry()">↪ Traer ${prev.length} ${prev.length===1?'pendiente':'pendientes'} de la semana pasada</button>`:''}</section>`}
+function plObjAdd(f){const t=(f.t.value||'').trim();if(!t)return toast('Escribe el resultado que quieres lograr.');const l=plWeek();if(l.length>=5)return toast('Máximo 5 objetivos. Menos es más.');l.push({id:uid(),text:t,goal:f.g.value||'',done:false});plSave()}
+function plObjToggle(id){const o=plWeek().find(x=>x.id===id);if(!o)return;o.done=!o.done;plSave(o.done?'Objetivo cumplido. ¡Eso!':'')}
+function plObjDel(id){const P=plRoot(),ws=E.weekStart();P.weeks[ws]=plWeek(ws).filter(x=>x.id!==id);plSave()}
+function plObjCarry(){const ws=E.weekStart(),prev=plWeekPeek(E.shift(ws,-7)).filter(o=>!o.done),l=plWeek(ws);prev.slice(0,5-l.length).forEach(o=>l.push({...o,id:uid(),done:false}));plSave('Objetivos traídos de la semana pasada')}
+
+// ── Tareas por planificar ──
+function plCands(){const t=E.today(),d=plPeek(t),inPlan=new Set((d?d.blocks:[]).filter(b=>b.task).map(b=>b.task)),wg=new Set(plWeekPeek().filter(o=>o.goal&&!o.done).map(o=>o.goal)),soon=E.shift(t,7);
+return state.tasks.filter(active).filter(scoped).filter(x=>x.status!=='done'&&!inPlan.has(x.id)).map(x=>{let sc=0;if(isUrgentTask(x))sc+=50;if(x.due&&x.due<t)sc+=45;if(x.due===t)sc+=40;if(x.focus)sc+=30;if(x.goal&&wg.has(x.goal))sc+=25;if(x.due&&x.due>t&&x.due<=soon)sc+=10;if(x.status==='doing')sc+=8;return{x,sc,wk:!!(x.goal&&wg.has(x.goal))}}).sort((a,b)=>b.sc-a.sc||(a.x.due||'9').localeCompare(b.x.due||'9'))}
+function plCandRow(c){const x=c.x,t=E.today(),over=x.due&&x.due<t;return `<div class="pl-cand ${plPick===x.id?'picked':''} ${over||isUrgentTask(x)?'hot':''}" draggable="true" ondragstart="plDragStart(event,'t:${x.id}')" ondragend="plDragEnd()" onclick="plPickTask('${x.id}')"><span class="pl-grip" aria-hidden="true">⋮⋮</span><div class="pl-cand-main"><b>${esc(x.title)}</b><small>${tag(x.area)}${x.due?` <span class="tag ${over?'red':''}">${over?'Vencida · ':''}${esc(dayLabel(x.due))}</span>`:''}${c.wk?' <span class="tag lav">◎ Objetivo semana</span>':''}${x.focus?' <span class="tag green">★ Foco</span>':''}</small></div><div class="pl-cand-act" onclick="event.stopPropagation()">${btn('＋ Hoy',`plAuto('${x.id}')`,'ghost')}${over?btn('→ Mañana',`postpone('${x.id}')`,'ghost'):''}${btn('Soltar',`plRelease('${x.id}')`,'ghost')}</div></div>`}
+function plCandsHtml(){const t=E.today(),all=plCands(),over=all.filter(c=>c.x.due&&c.x.due<t);let list=plFilter==='over'?over:plFilter==='all'?all:all.filter(c=>c.sc>0).slice(0,12);
+const tabs=[['sug','Sugeridas'],['over','Vencidas ('+over.length+')'],['all','Todas ('+all.length+')']].map(([v,l])=>btn(l,`plFilter='${v}';draw()`,plFilter===v?'selected':'')).join('');
+const picked=plPick?state.tasks.find(x=>x.id===plPick):null;
+return `<div class="panel-head"><h2>🧺 Por planificar</h2><small>Arrastra a tu día o toca y elige la hora</small></div><div class="toolbar pl-tabs">${tabs}</div>${picked?`<div class="pl-pickhint">👉 Toca una hora en tu día para ubicar <b>${esc(picked.title)}</b> ${btn('Cancelar',"plPick=null;draw()",'ghost')}</div>`:''}${plFilter==='over'&&over.length?'<p class="small muted pl-help">Decide cada vencida: <b>＋ Hoy</b> si la haces hoy, <b>→ Mañana</b> si puede esperar, <b>Soltar</b> si ya no tiene fecha real.</p>':''}<div class="pl-cand-list">${list.map(plCandRow).join('')||empty(plFilter==='over'?'Sin vencidas.':'Nada pendiente por planificar.',plFilter==='over'?'Todo tiene un lugar. 👏':'',btn('＋ Tarea',"edit('task')"))}</div>${plFilter==='sug'&&all.length>list.length?`<button class="ghost pl-more" onclick="plFilter='all';draw()">Ver las ${all.length} tareas abiertas</button>`:''}`}
+function plPickTask(id){plPick=plPick===id?null:id;draw()}
+function plRelease(id){const x=state.tasks.find(t=>t.id===id);if(!x)return;x.due='';x.urgent=false;persist();draw();toast('Sin fecha. Queda en Metas y proyectos para cuando toque.')}
+
+// ── Tu día en bloques ──
+function plFixed(t){const out=[];calItems(t,t,{withDone:true}).forEach(x=>{if((x.kind==='evento'||x.kind==='reunion')&&x.time){const s=toMin(x.time),e=x.end?toMin(x.end):s+60;out.push({kind:x.kind,title:x.title,s,e:Math.max(e,s+30),x})}});
+const hb={};dueRoutines().forEach(o=>{const r=o.r;if(!r.time)return;const s=toMin(r.time);(hb[s]=hb[s]||[]).push({r,o})});
+Object.keys(hb).forEach(k=>{const l=hb[k],s=+k;if(l.length===1){const {r,o}=l[0];out.push({kind:'habito',title:r.title,s,e:s+Math.max(30,habitDur(r)),done:o.done,x:{kind:'habito',id:r.id}})}else{const dn=l.filter(z=>z.o.done).length;out.push({kind:'habito',title:`${l.length} hábitos (${dn}/${l.length} hechos)`,tip:l.map(z=>(z.o.done?'✓ ':'○ ')+z.r.title).join('\n'),s,e:s+30,done:dn===l.length,go:"go('rutinas')"})}});return out}
+function plY(m){return (m-PL_START)/PL_SLOT*PL_PX}
+function plLayout(items){items.sort((a,b)=>a.s-b.s||b.e-a.e);let cl=[],end=-1;const flush=()=>{const lanes=[];cl.forEach(it=>{let i=0;while(lanes[i]>it.s)i++;lanes[i]=it.e;it.lane=i});const n=lanes.length;cl.forEach(it=>it.n=n);cl=[]};
+items.forEach(it=>{if(it.s>=end&&cl.length){flush();end=-1}cl.push(it);end=Math.max(end,it.e)});if(cl.length)flush();return items}
+function plPos(it){return `top:${plY(Math.max(it.s,PL_START))+1}px;height:${Math.max(PL_PX-3,plY(Math.min(it.e,PL_END))-plY(Math.max(it.s,PL_START))-3)}px;left:calc(60px + (100% - 66px) * ${it.lane} / ${it.n});width:calc((100% - 66px) / ${it.n} - 4px)`}
+function plTimeline(){const t=E.today(),d=plPeek(t)||{blocks:[]},now=nowMin(),H=plY(PL_END);
+let rows='';for(let m=PL_START;m<PL_END;m+=PL_SLOT)rows+=`<div class="pl-slot ${m%60?'half':''}" style="top:${plY(m)}px;height:${PL_PX}px">${m%60?'':`<span>${plHour(m)}</span>`}</div>`;
+const items=plLayout([...plFixed(t).filter(f=>f.e>PL_START&&f.s<PL_END).map(f=>({...f,fixed:true})),...d.blocks.map(b=>({b,s:toMin(b.start),e:toMin(b.start)+(+b.dur||60)}))]);
+const html=items.map(it=>{const short=it.e-it.s<=30||it.n>2;
+ if(it.fixed)return `<div class="pl-fixed k-${it.kind} ${it.done?'done':''} ${short?'short':''}" style="${plPos(it)}" onclick="event.stopPropagation();${it.go||itemClick(it.x)}" title="${esc(it.tip||it.title)}"><b>${(KIND[it.kind]||['•'])[0]} ${esc(it.title)}</b><small>${fromMin(it.s)}${short?'':'–'+fromMin(it.e)}</small></div>`;
+ const b=it.b,tk=plTask(b),done=plBDone(b),title=tk?tk.title:b.title,area=tk?tk.area:b.area;
+ return `<div class="pl-block ${done?'done':''} ${area&&isPersonalArea(area)?'pers':''} ${short?'short':''}" style="${plPos(it)};z-index:${4+it.lane}" draggable="true" ondragstart="plDragStart(event,'b:${b.id}')" ondragend="plDragEnd()" onclick="event.stopPropagation()" title="${esc(title)}"><button class="check ${done?'done':''}" onclick="plDone('${b.id}')" aria-label="Completar">${done?'✓':''}</button><div class="pl-b-main"><b>${esc(title)}</b><small>${fromMin(it.s)}–${fromMin(it.e)} · ${plDurTxt(it.e-it.s)}${tk?'':' · libre'}</small></div><div class="pl-b-act"><button onclick="plDur('${b.id}',-30)" aria-label="Acortar">−</button><button onclick="plDur('${b.id}',30)" aria-label="Alargar">＋</button><button onclick="plRemove('${b.id}')" aria-label="Quitar del día">✕</button></div></div>`}).join('');
+const nowLine=now>=PL_START&&now<=PL_END?`<div class="pl-now" style="top:${plY(now)}px"><span>${fromMin(now)}</span></div>`:'';
+return `<div class="pl-scroll" id="pl-scroll" onscroll="plScroll=this.scrollTop"><div class="pl-canvas ${plPick?'picking':''}" id="pl-canvas" style="height:${H}px" ondragover="plOver(event)" ondragleave="plLeave(event)" ondrop="plDrop(event)" onclick="plCanvasClick(event)">${rows}${html}${nowLine}<div class="pl-ghost" id="pl-ghost"></div></div></div>`}
+function plMinAt(e){const c=$('pl-canvas');if(!c)return PL_START;const r=c.getBoundingClientRect();return PL_START+Math.floor((e.clientY-r.top)/PL_PX)*PL_SLOT}
+function plOver(e){e.preventDefault();const g=$('pl-ghost'),m=Math.max(PL_START,Math.min(PL_END-PL_SLOT,plMinAt(e)));if(g){g.style.display='block';g.style.top=plY(m)+'px';g.textContent=fromMin(m)}}
+function plLeave(e){const c=$('pl-canvas');if(c&&e.relatedTarget&&c.contains(e.relatedTarget))return;const g=$('pl-ghost');if(g)g.style.display='none'}
+function plDragStart(e,ref){plDrag=ref;try{e.dataTransfer.setData('text/plain',ref);e.dataTransfer.effectAllowed='move'}catch(_){}}
+function plDragEnd(){plDrag=null;const g=$('pl-ghost');if(g)g.style.display='none'}
+function plDrop(e){e.preventDefault();const ref=(e.dataTransfer&&e.dataTransfer.getData('text/plain'))||plDrag;plDrag=null;if(ref)plPlace(ref,plMinAt(e))}
+function plUnplanDrop(e){e.preventDefault();const ref=(e.dataTransfer&&e.dataTransfer.getData('text/plain'))||plDrag;plDrag=null;if(ref&&ref.startsWith('b:'))plRemove(ref.slice(2))}
+function plCanvasClick(e){const m=plMinAt(e);if(plPick)return plPlace('t:'+plPick,m);const f=document.querySelector('.pl-free');if(f){f.s.value=fromMin(Math.max(PL_START,Math.min(PL_END-PL_SLOT,m)));f.t.focus()}}
+function plPlace(ref,m){m=Math.max(PL_START,Math.min(PL_END-PL_SLOT,Math.floor(m/PL_SLOT)*PL_SLOT));const d=plDay();
+ if(ref.startsWith('b:')){const b=d.blocks.find(b=>b.id===ref.slice(2));if(!b)return;b.start=fromMin(m)}
+ else{const tk=state.tasks.find(x=>x.id===ref.slice(2));if(!tk)return;d.blocks.push({id:uid(),task:tk.id,title:tk.title,area:tk.area,start:fromMin(m),dur:tk.focus?90:60});if(tk.status==='pending')tk.status='pending'}
+ plPick=null;plSave()}
+function plFreeSlot(dur){const t=E.today(),d=plPeek(t)||{blocks:[]},busy=[...plFixed(t).map(f=>[f.s,f.e]),...d.blocks.map(b=>[toMin(b.start),toMin(b.start)+(+b.dur||60)])],from=Math.max(8*60,Math.ceil(nowMin()/PL_SLOT)*PL_SLOT);
+ for(let x=from;x+dur<=19*60;x+=PL_SLOT)if(!busy.some(([a,b])=>x<b&&x+dur>a))return x;return null}
+function plAuto(id){const tk=state.tasks.find(x=>x.id===id);if(!tk)return;const dur=tk.focus?90:60,x=plFreeSlot(dur);if(x===null){plPick=id;draw();return toast('No queda un hueco libre de '+plDurTxt(dur)+'. Toca una hora en tu día para ubicarla.')}plPlace('t:'+id,x);toast('Agendada a las '+fmtTime(fromMin(x)))}
+function plFree(f){const t=(f.t.value||'').trim();if(!t)return toast('Escribe qué vas a hacer en ese bloque.');plDay().blocks.push({id:uid(),task:'',title:t,area:'',start:f.s.value,dur:+f.d.value||60,done:false});plSave()}
+function plDone(id){const d=plDay(),b=d.blocks.find(x=>x.id===id);if(!b)return;const tk=plTask(b);if(tk){tk.status=tk.status==='done'?'pending':'done';tk.completedAt=tk.status==='done'?new Date().toISOString():null}else b.done=!b.done;plSave()}
+function plDur(id,n){const b=plDay().blocks.find(x=>x.id===id);if(!b)return;b.dur=Math.max(30,Math.min(480,(+b.dur||60)+n));plSave()}
+function plRemove(id){const d=plDay();d.blocks=d.blocks.filter(x=>x.id!==id);plSave()}
+function plFreeForm(){let o='';const def=fromMin(Math.max(PL_START,Math.min(PL_END-PL_SLOT,Math.ceil(nowMin()/PL_SLOT)*PL_SLOT)));for(let m=PL_START;m<PL_END;m+=PL_SLOT){const v=fromMin(m);o+=`<option value="${v}" ${v===def?'selected':''}>${v}</option>`}
+return `<form class="pl-free" onsubmit="event.preventDefault();plFree(this)"><input name="t" maxlength="80" placeholder="Bloque libre: correos, llamadas, almuerzo…" aria-label="Bloque libre"><select name="s" aria-label="Hora">${o}</select><select name="d" aria-label="Duración">${[30,60,90,120,180].map(n=>`<option value="${n}" ${n===60?'selected':''}>${plDurTxt(n)}</option>`).join('')}</select><button>＋</button></form>`}
+
+// ── Rituales ──
+function plRitual(){const t=E.today(),d=plPeek(t),blocks=d?d.blocks:[],done=blocks.filter(plBDone).length,objs=plWeekPeek(),over=state.tasks.filter(active).filter(scoped).filter(x=>x.status!=='done'&&x.due&&x.due<t).length,y=plPeek(E.shift(t,-1)),late=nowMin()>=16*60;
+if(d&&d.closed)return `<section class="pl-ritual closed"><div><div class="eyebrow">🌙 DÍA CERRADO</div><p>${d.win?'Lo bueno de hoy: <b>'+esc(d.win)+'</b>. ':''}${d.first?'Mañana empiezas por: <b>'+esc(d.first)+'</b>.':'Descansa: todo tiene un lugar.'}</p></div>${btn('Reabrir el día',"plReopen()",'ghost')}</section>`;
+if(!d||!d.started){const steps=[[objs.length>0,'Define o revisa tus objetivos de la semana',"document.getElementById('pl-week').scrollIntoView({behavior:'smooth'})"],[over===0,over?`Decide qué hacer con tus ${over} vencidas`:'Sin vencidas',"plFilter='over';draw();setTimeout(()=>document.getElementById('pl-plan').scrollIntoView({behavior:'smooth'}),50)"],[blocks.length>=3,`Arma tu día en bloques (${blocks.length}/3)`,"document.getElementById('pl-plan').scrollIntoView({behavior:'smooth'})"]];
+ return `<section class="pl-ritual morning"><div><div class="eyebrow">☀️ RITUAL DE MAÑANA · 5 MINUTOS</div><h2>${y&&y.first?`Ayer decidiste empezar por <span>${esc(y.first)}</span>`:'Antes de reaccionar, <span>decide tu día.</span>'}</h2><ol>${steps.map(([ok,txt,a])=>`<li class="${ok?'ok':''}"><a href="#" onclick="event.preventDefault();${a}">${ok?'✓':'○'} ${txt}</a></li>`).join('')}</ol></div><div class="pl-ritual-cta">${btn('Listo, a trabajar →',"plStart()",'acid')}${late?btn('🌙 Cerrar el día',"plCloseOpen()",'ghost light'):''}</div></section>`}
+const pct=blocks.length?Math.round(done/blocks.length*100):0,next=blocks.filter(b=>!plBDone(b)).sort((a,b)=>a.start.localeCompare(b.start))[0],nt=next?(plTask(next)||next).title:'';
+return `<section class="pl-ritual on"><div class="pl-prog"><div class="eyebrow">TU DÍA EN MARCHA</div><p><b>${done}/${blocks.length}</b> bloques cumplidos${nt?` · Sigue: <b>${esc(next.start)} ${esc(nt)}</b>`:''}</p><div class="progress"><span style="width:${pct}%"></span></div></div>${btn('🌙 Cerrar el día',"plCloseOpen()",late?'acid':'ghost light')}</section>`}
+function plStart(){const d=plDay();if(!d.blocks.length&&!confirm('Aún no tienes bloques en tu día. ¿Empezar de todas formas?'))return;d.started=true;plSave('A trabajar. Un bloque a la vez.')}
+function plReopen(){const d=plDay();d.closed=false;plSave()}
+function plCloseOpen(){const t=E.today(),d=plDay(),pend=d.blocks.filter(b=>!plBDone(b));let dl=$('pl-close');if(!dl){dl=document.createElement('dialog');dl.id='pl-close';document.body.appendChild(dl)}
+dl.innerHTML=`<form onsubmit="event.preventDefault();plCloseSave(this)"><div class="dialog-head"><h2>🌙 Cierre del día</h2><button type="button" aria-label="Cerrar" onclick="closeDialog('pl-close')">×</button></div><p class="muted">Nada se queda flotando: cada pendiente queda con un lugar.</p>${pend.length?`<label>Lo que no alcanzaste (${pend.length})</label><div class="pl-close-list">${pend.map(b=>`<div class="pl-close-row"><b>${esc((plTask(b)||b).title)}</b><select name="b-${b.id}" aria-label="Qué hacer"><option value="tomorrow">→ Mañana</option><option value="done">✓ Sí lo hice</option><option value="drop">Soltar (sin fecha)</option></select></div>`).join('')}</div>`:'<div class="urg-ok">✅ Cumpliste todos tus bloques.</div>'}<label for="pl-win">¿Qué salió bien hoy?</label><input id="pl-win" name="win" maxlength="140" value="${esc(d.win||'')}"><label for="pl-first">¿Con qué empiezas mañana?</label><input id="pl-first" name="first" maxlength="100" value="${esc(d.first||'')}" placeholder="Lo primero, antes de abrir WhatsApp"><div class="form-actions" style="display:flex;gap:8px;justify-content:flex-end;margin-top:20px"><button type="button" onclick="closeDialog('pl-close')">Cancelar</button><button class="primary">Cerrar el día</button></div></form>`;dl.showModal()}
+function plCloseSave(f){const t=E.today(),tm=E.shift(t,1),d=plDay(),nd=plDay(tm);d.blocks.filter(b=>!plBDone(b)).forEach(b=>{const v=f['b-'+b.id]?f['b-'+b.id].value:'tomorrow',tk=plTask(b);
+ if(v==='done'){if(tk){tk.status='done';tk.completedAt=new Date().toISOString()}else b.done=true}
+ else if(v==='drop'){if(tk){tk.due='';tk.urgent=false}}
+ else{if(tk)tk.due=tm;if(!nd.blocks.some(x=>tk?x.task===tk.id:x.title===b.title))nd.blocks.push({...b,id:uid(),done:false})}});
+d.win=(f.win.value||'').trim();d.first=(f.first.value||'').trim();d.closed=true;closeDialog('pl-close');plSave('Día cerrado. Mañana ya tiene un punto de partida.')}
+function plAfter(){const s=$('pl-scroll');if(!s)return;if(plScroll===null){const m=Math.max(PL_START,Math.min(nowMin(),PL_END)-90);s.scrollTop=plY(m);plScroll=s.scrollTop}else s.scrollTop=plScroll}
+
+function todayView(){calCache=[];refreshExt(false);const t=E.today(),p=dayPlan(),tips=coachTips(p);
+const goals=state.goals.filter(active).filter(scoped),upcoming=calItems(E.shift(t,1),E.shift(t,7)).slice(0,8);
+setTimeout(plAfter,0);
+const plan=`<div class="pl-grid" id="pl-plan"><section class="panel pl-cands" ondragover="event.preventDefault()" ondrop="plUnplanDrop(event)">${plCandsHtml()}</section><section class="panel pl-day"><div class="panel-head"><h2>🗓️ Tu día en bloques</h2>${btn('＋ Evento',`editEvent(null,{date:'${t}'})`,'ghost')}</div>${plFreeForm()}${plTimeline()}<div class="pl-legend"><span class="lg task">Tus bloques</span><span class="lg fixed">Eventos y hábitos</span><span class="small muted">Arrastra un bloque para moverlo · ✕ lo devuelve a la lista</span></div></section></div>`;
+const bottom=`<div class="dashboard-grid pl-bottom"><div>${urgentHtml(5)}${panel('Proyectos y metas',goals.length?goals.slice().sort(goalSort).slice(0,5).map(g=>{const h=goalHealth(g);return `<div class="goal-mini" onclick="go('metas')"><div class="gm-top"><b>${esc(g.title)}</b><span class="gc-health ${h.c}">${h.l}</span></div><div class="progress ${h.c}"><span style="width:${h.p.pct}%"></span></div><small>${h.p.pct}% · ${h.p.done}/${h.p.total} acciones${g.due?' · '+esc(dayLabel(g.due)):''}</small></div>`}).join(''):empty('Define tu próxima meta.','',btn('Crear meta',"edit('goal')")),btn('Ver todo ↗',"go('metas')",'ghost'))}</div><div>${panel('Consejos para hoy',tips.slice(0,3).map(x=>`<div class="tip"><span>${x.i}</span><p>${esc(x.t)}${x.a?` <a href="#" onclick="event.preventDefault();${x.a}">${esc(x.al)} ↗</a>`:''}</p></div>`).join(''))}${panel('Próximos 7 días',upcoming.length?upcoming.map(x=>`<div class="mini-row" onclick="${itemClick(x)}"><span>${esc(dayLabel(x.date))}${x.time?' · '+esc(x.time):''}</span><b>${(KIND[x.kind]||['•'])[0]} ${esc(x.title)}</b></div>`).join(''):empty('Semana despejada.',''),btn('Agenda ↗',"go('calendario')",'ghost'))}</div></div>`;
+return heading('Tu día, <em>con intención.</em>',esc(greet())+', Ana. Decide primero, ejecuta después.',`<span class="date-chip">${esc(longDate())}</span>${btn('＋ Capturar',"edit('note')",'primary')}`)+scopes()+plRitual()+plWeekHtml()+plan+bottom}
 
 // ═══════════════════════════════════════════════
 // V4 · LO URGENTE A LA VISTA Y AVANCE DE PROYECTOS POR ACCIONES
